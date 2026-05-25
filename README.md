@@ -109,17 +109,9 @@ disp('3. DSSS requires wider bandwidth.');
 disp('4. FHSS is simpler to synchronize.');
 ```
 
----
+## Output
 
-## Expected Output
-
-The program displays:
-
-1. Original binary data
-2. DSSS spread spectrum waveform
-3. FHSS hopping waveform
-
----
+<img width="638" height="394" alt="image" src="https://github.com/user-attachments/assets/8874637d-80df-47b2-8842-83a59aded2ce" />
 
 ## Comparison Between DSSS and FHSS
 
@@ -132,8 +124,31 @@ The program displays:
 | Synchronization    | Complex               | Easier            |
 | Applications       | CDMA, GPS             | Bluetooth         |
 
----
+## Advantages of DSSS
+* High resistance to noise and interference
+* Better signal security and privacy
+* Supports multiple users simultaneously
+* Good performance in multipath fading environments
+* Difficult to intercept without PN sequence
 
-## Conclusion
+## Applications of DSSS
+* CDMA mobile communication systems
+* GPS navigation systems
+* Wi-Fi (IEEE 802.11b)
+* Military secure communications
+* Satellite communication systems
 
-The MATLAB simulation demonstrates the operational difference between DSSS and FHSS systems. DSSS spreads data using a pseudo-random code, while FHSS changes carrier frequencies periodically. Both techniques improve communication reliability and security in wireless systems.
+## Advantages of FHSS
+* Excellent resistance to jamming
+* Improved communication security
+* Lower interference with other systems
+* Efficient spectrum utilization
+* Simpler implementation compared to DSSS
+  
+## Applications of FHSS
+* Bluetooth communication
+* Military radio systems
+* Wireless sensor networks
+* Industrial wireless communication
+* Cordless telephones
+
